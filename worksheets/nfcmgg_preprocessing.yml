@@ -14,8 +14,7 @@ id_field: samplename
 # - type: The type of the field. Can be one of the following: string (default), integer, float, boolean.
 input:
   id:
-  sample:
-    source: samplename
+  samplename:
   tag:
     default: ""
   organism:
@@ -29,6 +28,10 @@ input:
   sex:
     default: U
   proband:
+  labels:
+    default: []
+  design_name:
+    default: ""
 # Define extra values to be added to the input data, possibly based on other input data
 # This can also be used to overwrite values from the samplesheet if necessary
 # - description: A description of the field. (this is not used by the plugin)
@@ -145,6 +148,7 @@ samplesheets:
       }
     fields:
       sample:
+        source: samplename
       family:
         source: family_number
       pool:
@@ -174,6 +178,7 @@ samplesheets:
       data.clusters?.toLong() >= 1000000L
     fields:
       sample:
+        source: samplename
       fastq_1:
       fastq_2:
       strandedness:
@@ -240,6 +245,7 @@ samplesheets:
       && data.sample_type?.toLowerCase() == 'dna'
     fields:
       sample:
+        source: samplename
       batch:
         source: exomecnv_batch
       family:
@@ -279,6 +285,7 @@ samplesheets:
       }
     fields:
       sample:
+        source: samplename
       family:
         source: family_number
       cram:
