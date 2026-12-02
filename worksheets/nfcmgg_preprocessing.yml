@@ -13,7 +13,6 @@ id_field: samplename
 # - source: The name of the field in the original samplesheet. If not provided, the key will be used.
 # - type: The type of the field. Can be one of the following: string (default), integer, float, boolean.
 input:
-  id:
   samplename:
   tag:
     default: ""
@@ -194,7 +193,7 @@ samplesheets:
         || data.genome?.toLowerCase() == 'mm10'
       )
       && data.sample_type?.toLowerCase() in ['dna', 'tissue']
-      && !data.id?.startsWith('mtD')
+      && !data.samplename?.startsWith('mtD')
     filter_func: |
       if (data.clusters?.toLong() < 1000000L) {
           return false
@@ -221,6 +220,7 @@ samplesheets:
       }
     fields:
       id:
+        source: samplename
       organism:
       tag:
       binsize:
