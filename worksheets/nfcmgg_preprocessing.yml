@@ -29,8 +29,6 @@ input:
   proband:
     default: true
     type: boolean
-  labels:
-    default: []
   design_name:
     default: ""
 # Define extra values to be added to the input data, possibly based on other input data
@@ -163,6 +161,7 @@ samplesheets:
         source: snp_cram
       snp_bam_index:
         source: snp_crai
+      design_name:
       sex:
       binsize:
       normdup:
