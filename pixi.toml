@@ -10,3 +10,4 @@ version = "0.1.0"
 [dependencies]
 nextflow = ">=26.10.7,<27"
 prek = ">=0.6.0,<0.7"
+nf-test = ">=0.9.5,<0.10"
