@@ -1,0 +1,53 @@
+## A standard DNA sample (WGS)
+- id: D123456WGS
+  samplename: D123456WGS
+  organism: Homo sapiens
+  tag: WGS
+  aligner: snap
+  sample_type: DNA
+  binsize: 10
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: WGS_prep
+  sex: M
+  test_settings:
+    coverage_percentage_40x: 95.0
+    samtools_mean_depth: 45.3
+## A standard SNP DNA sample (WGS)
+- id: snp_D123456WGS
+  samplename: snp_D123456WGS
+  organism: Homo sapiens
+  tag: SNP
+  aligner: snap
+  sample_type: DNA
+  binsize: 10
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: SNP_WGS_prep
+  sex: M
+## A standard DNA sample (WES)
+- id: D123456WES
+  samplename: D123456WES
+  organism: Homo sapiens
+  tag: WES
+  aligner: snap
+  sample_type: DNA
+  binsize: 15
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: WES_prep
+  sex: F
+  test_settings:
+    coverage_percentage_20x: 95.0
+## A standard SNP DNA sample (WES)
+- id: snp_D123456WES
+  samplename: snp_D123456WES
+  organism: Homo sapiens
+  tag: SNP
+  aligner: snap
+  sample_type: DNA
+  binsize: 15
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: SNP_WES_prep
+  sex: F
