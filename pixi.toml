@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Nicolas Vannieuwkerke <nicolas.vannieuwkerke@ugent.be>"]
+channels = ["bioconda", "conda-forge"]
+name = "configs"
+platforms = ["linux-64", "osx-64", "osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+nextflow = ">=26.10.7,<27"
+prek = ">=0.6.0,<0.7"
