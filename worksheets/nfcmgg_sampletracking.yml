@@ -15,6 +15,8 @@ input:
     source: snp_bam_index
   snp_fastq1:
   snp_fastq2:
+  bed:
+  bed_index:
   sex:
     default: U
   binsize:
@@ -23,35 +25,47 @@ input:
   vivar_project:
   organism:
   tag:
+values:
+  exomecnv_batch:
+    func: 'data.pool + "_" + data.calculated_sex'
 metrics:
   calculated_sex:
     pattern: ".*_data$"
-    subpath: "TODO" #TODO
+    subpath: "multiqc_ngsbits-sex-prediction-table.txt"
     filetype: tsv
     id: Sample
     field: calculated_sex
-  best_sample_match:
+  sex_match_certainty:
     pattern: ".*_data$"
-    subpath: "TODO" #TODO
+    subpath: "multiqc_ngsbits-sex-prediction-table.txt"
     filetype: tsv
     id: Sample
-    field: picard-Best_match
+    field: match_certainty
+  crosscheck_status:
+    pattern: ".*_data$"
+    subpath: "multiqc_general_stats.txt"
+    filetype: tsv
+    id: Sample
+    field: picard-Crosschecks
 samplesheets:
   - name: nfcmgg_smallvariants_samplesheet.yaml
     description: The samplesheet for the nf-cmgg/smallvariants pipeline
     filter_func: |
-      data.calculated_sex == data.sex && data.best_sample_match == data.sample
+      data.crosscheck_status == 'All expected'
     fields:
       sample:
       family:
       cram:
       crai:
       calculated_sex:
-      best_sample_match:
+      smaple_sex:
+        source: sex
+      crosscheck_status:
+      sex_match_certainty:
   - name: nfcmgg_vivar_samplesheet.yaml
     description: The samplesheet for the nf-cmgg/vivar pipeline
     filter_func: |
-      data.calculated_sex == data.sex && data.best_sample_match == data.sample
+      data.crosscheck_status == 'All expected'
     fields:
       id:
         source: sample
@@ -67,4 +81,20 @@ samplesheets:
       reads_index:
         source: crai
       calculated_sex:
-      best_sample_match:
+      smaple_sex:
+        source: sex
+      crosscheck_status:
+      sex_match_certainty:
+  - name: nfcmgg_exomecnv_samplesheet.yaml
+    description: The samplesheet for the nf-cmgg/exomecnv pipeline
+    filter_func: |
+      data.crosscheck_status == 'All expected'
+    fields:
+      sample:
+      batch:
+        source: exomecnv_batch
+      family:
+      cram:
+      crai:
+      bed:
+      bed_index:
