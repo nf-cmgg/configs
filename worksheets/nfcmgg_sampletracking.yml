@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/nf-cmgg/plugin/main/worksheet-schema.json
+name: nf-cmgg/sampletracking
+id_field: sample
+input:
+  sample:
+  family:
+  pool:
+  cram:
+    source: sample_bam
+  crai:
+    source: sample_bam_index
+  snp_cram:
+    source: snp_bam
+  snp_crai:
+    source: snp_bam_index
+  bed:
+  bed_index:
+  sex:
+    default: U
+  binsize:
+  normdup:
+  nipt:
+  vivar_project:
+  organism:
+  tag:
+values:
+  exomecnv_batch:
+    func: 'data.pool + "_" + data.calculated_sex'
+metrics:
+  calculated_sex:
+    pattern: ".*_data$"
+    subpath: "multiqc_ngsbits-sex-prediction-table.txt"
+    filetype: tsv
+    id: Sample
+    field: calculated_sex
+  sex_match_certainty:
+    pattern: ".*_data$"
+    subpath: "multiqc_ngsbits-sex-prediction-table.txt"
+    filetype: tsv
+    id: Sample
+    field: match_certainty
+  crosscheck_status:
+    pattern: ".*_data$"
+    subpath: "multiqc_general_stats.txt"
+    filetype: tsv
+    id: Sample
+    field: picard-Crosschecks
+samplesheets:
+  - name: nfcmgg_smallvariants_samplesheet.yaml
+    description: The samplesheet for the nf-cmgg/smallvariants pipeline
+    filter_func: |
+      data.crosscheck_status == 'All expected'
+    fields:
+      sample:
+      family:
+      cram:
+      crai:
+      calculated_sex:
+      smaple_sex:
+        source: sex
+      crosscheck_status:
+      sex_match_certainty:
+  - name: nfcmgg_vivar_samplesheet.yaml
+    description: The samplesheet for the nf-cmgg/vivar pipeline
+    filter_func: |
+      data.crosscheck_status == 'All expected'
+    fields:
+      id:
+        source: sample
+      organism:
+      tag:
+      binsize:
+      project:
+        source: vivar_project
+      normdup:
+      nipt:
+      reads:
+        source: cram
+      reads_index:
+        source: crai
+      calculated_sex:
+      smaple_sex:
+        source: sex
+      crosscheck_status:
+      sex_match_certainty:
+  - name: nfcmgg_exomecnv_samplesheet.yaml
+    description: The samplesheet for the nf-cmgg/exomecnv pipeline
+    filter_func: |
+      data.crosscheck_status == 'All expected'
+    fields:
+      sample:
+      batch:
+        source: exomecnv_batch
+      family:
+      cram:
+      crai:
+      bed:
+      bed_index:
