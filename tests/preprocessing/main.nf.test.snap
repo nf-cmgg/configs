@@ -2,6 +2,59 @@
     "Run test": {
         "content": [
             {
+                "CNVseq": {
+                    "nfcmgg_exomecnv_samplesheet.yaml": [
+                        {
+                            "sample": "mtD123456",
+                            "batch": "mito_prep_U",
+                            "family": "mito_family",
+                            "cram": "test_data/mtD123456.cram",
+                            "crai": "test_data/mtD123456.cram.crai",
+                            "bed": "test_data/mtD123456.per-base.bed.gz"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet.yaml": [
+                        {
+                            "sample": "mtD123456",
+                            "family": "mito_family",
+                            "pool": "mito_prep",
+                            "sample_bam": "test_data/mtD123456.cram",
+                            "sample_bam_index": "test_data/mtD123456.cram.crai",
+                            "design_name": "",
+                            "sex": "U",
+                            "binsize": "20",
+                            "normdup": false,
+                            "nipt": false,
+                            "vivar_project": "test_project"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_smallvariants_samplesheet.yaml": [
+                        {
+                            "sample": "mtD123456",
+                            "family": "mito_family",
+                            "cram": "test_data/mtD123456.cram",
+                            "crai": "test_data/mtD123456.cram.crai"
+                        }
+                    ],
+                    "nfcmgg_smallvariants_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcore_rnafusion_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcore_rnafusion_samplesheet_failed.yaml": [
+                        
+                    ]
+                },
                 "RNAseqMDG": {
                     "nfcmgg_exomecnv_samplesheet.yaml": [
                         
@@ -233,37 +286,53 @@
                         }
                     ],
                     "nfcmgg_vivar_samplesheet.yaml": [
-                        
+                        {
+                            "id": "D123456WES",
+                            "organism": "Homo sapiens",
+                            "tag": "WES",
+                            "binsize": 15,
+                            "project": "test_project",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/D123456WES.cram",
+                            "reads_index": "test_data/D123456WES.cram.crai",
+                            "reads_count": "1000005",
+                            "coverage_percentage_20x": "95.0",
+                            "coverage_percentage_40x": "",
+                            "samtools_mean_depth": ""
+                        },
+                        {
+                            "id": "D123456WES",
+                            "organism": "Homo sapiens",
+                            "tag": "WES",
+                            "binsize": 15,
+                            "project": "test_project",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/D123456WES.cram",
+                            "reads_index": "test_data/D123456WES.cram.crai",
+                            "reads_count": "1000005",
+                            "coverage_percentage_20x": "95.0",
+                            "coverage_percentage_40x": "",
+                            "samtools_mean_depth": ""
+                        },
+                        {
+                            "id": "D123mouse",
+                            "organism": "Mus musculus",
+                            "tag": "WES",
+                            "binsize": 100,
+                            "project": "test_project",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/D123mouse.cram",
+                            "reads_index": "test_data/D123mouse.cram.crai",
+                            "reads_count": "1569838",
+                            "coverage_percentage_20x": "98.0",
+                            "coverage_percentage_40x": "",
+                            "samtools_mean_depth": ""
+                        }
                     ],
                     "nfcmgg_vivar_samplesheet_failed.yaml": [
-                        {
-                            "id": "D123456WES",
-                            "organism": "Homo sapiens",
-                            "tag": "WES",
-                            "binsize": 15,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D123456WES.cram",
-                            "reads_index": "test_data/D123456WES.cram.crai",
-                            "coverage_percentage_20x": "95.0",
-                            "coverage_percentage_40x": "",
-                            "samtools_mean_depth": ""
-                        },
-                        {
-                            "id": "D123456WES",
-                            "organism": "Homo sapiens",
-                            "tag": "WES",
-                            "binsize": 15,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D123456WES.cram",
-                            "reads_index": "test_data/D123456WES.cram.crai",
-                            "coverage_percentage_20x": "95.0",
-                            "coverage_percentage_40x": "",
-                            "samtools_mean_depth": ""
-                        },
                         {
                             "id": "D258963WES",
                             "organism": "Homo sapiens",
@@ -274,6 +343,7 @@
                             "nipt": false,
                             "reads": "test_data/D258963WES.cram",
                             "reads_index": "test_data/D258963WES.cram.crai",
+                            "reads_count": "10589",
                             "coverage_percentage_20x": "60.5",
                             "coverage_percentage_40x": "",
                             "samtools_mean_depth": ""
@@ -288,6 +358,7 @@
                             "nipt": false,
                             "reads": "test_data/D258963WES.cram",
                             "reads_index": "test_data/D258963WES.cram.crai",
+                            "reads_count": "10589",
                             "coverage_percentage_20x": "60.5",
                             "coverage_percentage_40x": "",
                             "samtools_mean_depth": ""
@@ -448,37 +519,38 @@
                         }
                     ],
                     "nfcmgg_vivar_samplesheet.yaml": [
-                        
+                        {
+                            "id": "D123456WGS",
+                            "organism": "Homo sapiens",
+                            "tag": "WGS",
+                            "binsize": 10,
+                            "project": "test_project",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/D123456WGS.cram",
+                            "reads_index": "test_data/D123456WGS.cram.crai",
+                            "reads_count": "1000005",
+                            "coverage_percentage_20x": "",
+                            "coverage_percentage_40x": "95.0",
+                            "samtools_mean_depth": "45.3"
+                        },
+                        {
+                            "id": "D123456WGS",
+                            "organism": "Homo sapiens",
+                            "tag": "WGS",
+                            "binsize": 10,
+                            "project": "test_project",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/D123456WGS.cram",
+                            "reads_index": "test_data/D123456WGS.cram.crai",
+                            "reads_count": "1000005",
+                            "coverage_percentage_20x": "",
+                            "coverage_percentage_40x": "95.0",
+                            "samtools_mean_depth": "45.3"
+                        }
                     ],
                     "nfcmgg_vivar_samplesheet_failed.yaml": [
-                        {
-                            "id": "D123456WGS",
-                            "organism": "Homo sapiens",
-                            "tag": "WGS",
-                            "binsize": 10,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D123456WGS.cram",
-                            "reads_index": "test_data/D123456WGS.cram.crai",
-                            "coverage_percentage_20x": "",
-                            "coverage_percentage_40x": "95.0",
-                            "samtools_mean_depth": "45.3"
-                        },
-                        {
-                            "id": "D123456WGS",
-                            "organism": "Homo sapiens",
-                            "tag": "WGS",
-                            "binsize": 10,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D123456WGS.cram",
-                            "reads_index": "test_data/D123456WGS.cram.crai",
-                            "coverage_percentage_20x": "",
-                            "coverage_percentage_40x": "95.0",
-                            "samtools_mean_depth": "45.3"
-                        },
                         {
                             "id": "D258963WGS",
                             "organism": "Homo sapiens",
@@ -489,6 +561,7 @@
                             "nipt": false,
                             "reads": "test_data/D258963WGS.cram",
                             "reads_index": "test_data/D258963WGS.cram.crai",
+                            "reads_count": "25896",
                             "coverage_percentage_20x": "",
                             "coverage_percentage_40x": "60.0",
                             "samtools_mean_depth": "25.3"
@@ -503,6 +576,7 @@
                             "nipt": false,
                             "reads": "test_data/D258963WGS.cram",
                             "reads_index": "test_data/D258963WGS.cram.crai",
+                            "reads_count": "25896",
                             "coverage_percentage_20x": "",
                             "coverage_percentage_40x": "60.0",
                             "samtools_mean_depth": "25.3"
@@ -517,7 +591,7 @@
                 }
             }
         ],
-        "timestamp": "2026-12-09T14:51:55.278406017",
+        "timestamp": "2026-12-09T15:25:27.223758338",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.10.7"

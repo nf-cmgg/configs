@@ -14,6 +14,7 @@
   test_settings:
     coverage_percentage_40x: 95.0
     samtools_mean_depth: 45.3
+    clusters: 1000005
 ## A standard DNA sample (WGS) - failed
 - id: D258963WGS
   samplename: D258963WGS
@@ -29,6 +30,7 @@
   test_settings:
     coverage_percentage_40x: 60.0
     samtools_mean_depth: 25.3
+    clusters: 25896
 ## A standard SNP DNA sample (WGS)
 - id: snp_D123456WGS
   samplename: snp_D123456WGS
@@ -67,6 +69,7 @@
   sex: F
   test_settings:
     coverage_percentage_20x: 95.0
+    clusters: 1000005
 ## A standard SNP DNA sample (WES)
 - id: snp_D123456WES
   samplename: snp_D123456WES
@@ -93,6 +96,7 @@
   sex: F
   test_settings:
     coverage_percentage_20x: 60.5
+    clusters: 10589
 ## A standard SNP DNA sample (WES)
 - id: snp_D258963WES
   samplename: snp_D258963WES
@@ -151,3 +155,28 @@
   test_settings:
     clusters: 150
     lanes: 3
+## Mouse DNA sample
+- id: D123mouse
+  samplename: D123mouse
+  organism: Mus musculus
+  tag: WES
+  aligner: snap
+  sample_type: DNA
+  binsize: 50
+  vivar_project: test_project
+  family_number: mouse_family
+  library: WES_prep
+  test_settings:
+    coverage_percentage_20x: 98.0
+    clusters: 1569838
+## Mitochondrial DNA
+- id: mtD123456
+  samplename: mtD123456
+  organism: Homo sapiens
+  tag: CNVseq
+  aligner: snap
+  sample_type: DNA
+  binsize: 20
+  vivar_project: test_project
+  family_number: mito_family
+  library: mito_prep
