@@ -5,6 +5,7 @@
   tag: WGS
   aligner: snap
   sample_type: DNA
+  proband: false
   binsize: 10
   vivar_project: test_project
   family_number: Proband_123456
@@ -13,9 +14,36 @@
   test_settings:
     coverage_percentage_40x: 95.0
     samtools_mean_depth: 45.3
+## A standard DNA sample (WGS) - failed
+- id: D258963WGS
+  samplename: D258963WGS
+  organism: Homo sapiens
+  tag: WGS
+  aligner: snap
+  sample_type: DNA
+  binsize: 10
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: WGS_prep
+  sex: M
+  test_settings:
+    coverage_percentage_40x: 60.0
+    samtools_mean_depth: 25.3
 ## A standard SNP DNA sample (WGS)
 - id: snp_D123456WGS
   samplename: snp_D123456WGS
+  organism: Homo sapiens
+  tag: SNP
+  aligner: snap
+  sample_type: DNA
+  binsize: 10
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: SNP_WGS_prep
+  sex: M
+## A standard SNP DNA sample (WGS) - failed
+- id: snp_D258963WGS
+  samplename: snp_D258963WGS
   organism: Homo sapiens
   tag: SNP
   aligner: snap
@@ -51,3 +79,75 @@
   family_number: Proband_123456
   library: SNP_WES_prep
   sex: F
+## A standard DNA sample (WES) - failed
+- id: D258963WES
+  samplename: D258963WES
+  organism: Homo sapiens
+  tag: WES
+  aligner: snap
+  sample_type: DNA
+  binsize: 15
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: WES_prep
+  sex: F
+  test_settings:
+    coverage_percentage_20x: 60.5
+## A standard SNP DNA sample (WES)
+- id: snp_D258963WES
+  samplename: snp_D258963WES
+  organism: Homo sapiens
+  tag: SNP
+  aligner: snap
+  sample_type: DNA
+  binsize: 15
+  vivar_project: test_project
+  family_number: Proband_123456
+  library: SNP_WES_prep
+  sex: F
+## A standard RNA sample (rnafusion) - passed
+- id: R123456
+  samplename: R123456
+  genome: GRCh38
+  tag: RNAseqMDG
+  aligner: false
+  sample_type: RNA
+  family_number: Proband_123456
+  library: RNA_prep
+  test_settings:
+    clusters: 1200000
+## An RNA sample with multiple lanes (rnafusion) - passed
+- id: R56789
+  samplename: R56789
+  genome: GRCh38
+  tag: RNAseqMDG
+  aligner: false
+  sample_type: RNA
+  family_number: Proband_123456
+  library: RNA_prep
+  test_settings:
+    clusters: 1200000
+    lanes: 3
+## A standard RNA sample (rnafusion) - failed
+- id: R654321
+  samplename: R654321
+  genome: GRCh38
+  tag: RNAseqMDG
+  aligner: false
+  sample_type: RNA
+  family_number: Proband_123456
+  library: RNA_prep
+  test_settings:
+    clusters: 150
+## An RNA sample with multiple lanes (rnafusion) - failed
+- id: R654322
+  samplename: R654322
+  genome: GRCh38
+  tag: RNAseqMDG
+  aligner: false
+  sample_type: RNA
+  family_number: Proband_123456
+  library: RNA_prep
+  test_settings:
+    clusters: 150
+    lanes: 3

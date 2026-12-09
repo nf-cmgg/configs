@@ -8,10 +8,11 @@ workflow {
     main:
     def input_records: Channel = channel.fromList(new groovy.yaml.YamlSlurper().parseText(params.input.text) as List)
         .map { m ->
-            record(m)
+            record(m + [test_settings: record(m.test_settings ?: [:])])
         }
 
     output = PREPROCESSING(input_records)
+    output = output.mix(CREATE_METRICS(input_records.collect()))
 
     publish:
     out = output
@@ -19,7 +20,7 @@ workflow {
 
 output {
     out {
-        path ""
+        path "test_data/"
     }
 }
 
@@ -68,8 +69,67 @@ def define_standard_output(
     } else {
         files = files + [
             "${samplename}.cram",
-            "${samplename}.cram.crai"
+            "${samplename}.cram.crai",
+            "${samplename}.per-base.bed.gz",
+            "${samplename}.pre-base.bed.gz.csi"
         ]
     }
     return files
+}
+
+process CREATE_METRICS {
+    input:
+    inputs: Bag<Record>
+
+    output:
+    files("*")
+
+    exec:
+    define_metrics(
+        file("${task.workDir}/TEST_RUN_SAV_data/multiqc_bclconvert_bysample.txt"),
+        inputs,
+        "Sample",
+        [clusters: "clusters"]
+    )
+
+    define_metrics(
+        file("${task.workDir}/TEST_RUN_data/multiqc_general_stats.txt"),
+        inputs,
+        "Sample",
+        [
+            coverage_percentage_20x: 'mosdepth-20_x_pc',
+            coverage_percentage_40x: 'mosdepth-40_x_pc',
+            samtools_mean_depth: 'samtools_coverage-meandepth'
+        ]
+    )
+
+
+}
+
+def define_metrics(
+    file: Path,
+    records: Bag<Record>,
+    sample_column: String,
+    settingsMap: Map<String,String>
+) {
+    def delimiter = file.extension == "csv" ? ',' : "\t"
+    def settingKeys: Set<String> = settingsMap.keySet()
+    def content: String = ([sample_column] + settingsMap.values().toList()).join(delimiter) + "\n"
+    def validEntries = records
+        .findAll { it -> settingKeys.intersect(it.test_settings?.keySet() ?: []).size() > 0 }
+    
+    if (validEntries.size() <= 0) {
+        return
+    }
+
+    validEntries.each { it ->
+        def text: String = "${it.samplename}"
+        settingKeys.each { setting:String ->
+            text += "${delimiter}${it.test_settings[setting] ?: ''}"
+        }
+        content += "${text}\n"
+    }
+
+    file.parent.mkdirs()
+    file.text = content
 }
