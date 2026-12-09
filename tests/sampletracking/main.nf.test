@@ -1,0 +1,23 @@
+nextflow_pipeline {
+
+    name "Test Workflow main.nf"
+    script "tests/sampletracking/main.nf"
+
+    test("Run test") {
+
+        when {
+            params {
+                outdir = "$outputDir"
+            }
+        }
+
+        then {
+            assert workflow.success
+            assert snapshot(
+                Utils.create_yaml_snap(path("${outputDir}/samplesheets/"), outputDir)
+            ).match()
+        }
+
+    }
+
+}

@@ -1,0 +1,20 @@
+# A normal WES sample
+- sample: D123456WES
+  family: WES_fam
+  pool: WES_prep
+  sample_bam: /path/to/D123456WES.cram
+  sample_bam_index: /path/to/D123456WES.cram.crai
+  snp_bam: /path/to/snp_D123456WES.cram
+  snp_bam_index: /path/to/snp_D123456WES.cram.crai
+  design_name: test_design
+  sex: M
+  binsize: 10
+  normdup: true
+  nipt: false
+  bed: /path/to/D123456WES.per-base.bed.gz
+  bed_index: /path/to/D123456WES.per-base.bed.gz.csi
+  vivar_project: Exome
+  test_settings:
+    calculated_sex: M
+    sex_match_certainty: 100
+    crosscheck_status: All expected

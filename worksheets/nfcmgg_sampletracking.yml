@@ -13,8 +13,6 @@ input:
     source: snp_bam
   snp_crai:
     source: snp_bam_index
-  snp_fastq1:
-  snp_fastq2:
   bed:
   bed_index:
   sex:

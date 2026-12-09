@@ -166,6 +166,10 @@ samplesheets:
       binsize:
       normdup:
       nipt:
+      bed:
+        source: per_base_bed
+      bed_index:
+        source: per_base_bed_index
       vivar_project:
       coverage_percentage_20x:
       samtools_mean_depth:
