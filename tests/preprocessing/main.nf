@@ -106,6 +106,7 @@ def define_metrics(file: Path, records: Bag<Record>, sample_column: String, sett
 
     file.parent.mkdirs()
     file.text = content
+    return null
 }
 
 record TestSettings {
