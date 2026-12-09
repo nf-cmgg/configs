@@ -21,7 +21,7 @@ jobs:
         with:
           version: "0.9.5"
           install-pdiff: true
-      
+
       - name: Run nf-test
         shell: bash
         run: |

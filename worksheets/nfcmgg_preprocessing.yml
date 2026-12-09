@@ -82,25 +82,25 @@ output:
 # - field: The name of the field in the matched file that should be used as the value for the metric.
 metrics:
   clusters:
-    pattern: '.*_SAV_data$'
+    pattern: ".*_SAV_data$"
     subpath: "multiqc_bclconvert_bysample.txt"
     filetype: tsv
     id: Sample
     field: clusters
   coverage_percentage_20x:
-    pattern: '.*[^(SAV)]_data$'
+    pattern: ".*[^(SAV)]_data$"
     subpath: "multiqc_general_stats.txt"
     filetype: tsv
     id: Sample
     field: mosdepth-20_x_pc
   coverage_percentage_40x:
-    pattern: '.*[^(SAV)]_data$'
+    pattern: ".*[^(SAV)]_data$"
     subpath: "multiqc_general_stats.txt"
     filetype: tsv
     id: Sample
     field: mosdepth-40_x_pc
   samtools_mean_depth:
-    pattern: '.*[^(SAV)]_data$'
+    pattern: ".*[^(SAV)]_data$"
     subpath: "multiqc_general_stats.txt"
     filetype: tsv
     id: Sample
@@ -189,7 +189,7 @@ samplesheets:
     description: The samplesheet for the nf-cmgg/vivar pipeline
     include_func: |
       (
-        data.organism?.toLowerCase() == 'homo sapiens' 
+        data.organism?.toLowerCase() == 'homo sapiens'
         || data.organism?.toLowerCase() == 'mus musculus'
         || data.genome?.toLowerCase() == 'grch38'
         || data.genome?.toLowerCase() == 'mm10'
@@ -280,7 +280,7 @@ samplesheets:
               }
               // Default to 40X coverage for all probands and samples where proband field was empty
               return coverage >= 40.0f
-          // case 'scid_nbs': 
+          // case 'scid_nbs':
           //     return data.coverage_percentage_40x?.toFloat() >= 90.0f
           default:
               return true

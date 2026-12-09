@@ -25,14 +25,14 @@ input:
   tag:
 metrics:
   calculated_sex:
-    pattern: '.*_data$'
-    subpath: 'TODO' #TODO
+    pattern: ".*_data$"
+    subpath: "TODO" #TODO
     filetype: tsv
     id: Sample
     field: calculated_sex
   best_sample_match:
-    pattern: '.*_data$'
-    subpath: 'TODO' #TODO
+    pattern: ".*_data$"
+    subpath: "TODO" #TODO
     filetype: tsv
     id: Sample
     field: picard-Best_match
