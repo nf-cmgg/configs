@@ -36,17 +36,14 @@ process CREATE_METRICS {
         file("${task.workDir}/TEST_RUN_data/multiqc_ngsbits-sex-prediction-table.txt"),
         inputs,
         "Sample",
-        [
-            calculated_sex: "calculated_sex",
-            sex_match_certainty: "sex_match_certainty"
-        ]
+        [calculated_sex: "calculated_sex", sex_match_certainty: "sex_match_certainty"],
     )
 
     define_metrics(
         file("${task.workDir}/TEST_RUN_data/multiqc_general_stats.txt"),
         inputs,
         "Sample",
-        [crosscheck_status: 'picard-Crosschecks']
+        [crosscheck_status: 'picard-Crosschecks'],
     )
 }
 
