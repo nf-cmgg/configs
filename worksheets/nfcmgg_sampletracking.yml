@@ -18,8 +18,11 @@ input:
   sex:
     default: U
   binsize:
+    type: integer
   normdup:
+    type: boolean
   nipt:
+    type: boolean
   vivar_project:
   organism:
   tag:
