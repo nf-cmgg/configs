@@ -125,6 +125,7 @@ samplesheets:
     include_func: |
       (data.organism?.toLowerCase() == 'homo sapiens' || data.genome?.toLowerCase() == 'grch38')
       && data.sample_type?.toLowerCase() == 'dna'
+      && data.cram != null
     filter_func: |
       // Tag based metrics filters
       def coverage = 0.0f
@@ -200,6 +201,7 @@ samplesheets:
       )
       && data.sample_type?.toLowerCase() in ['dna', 'tissue']
       && !data.samplename?.startsWith('mtD')
+      && data.cram != null
     filter_func: |
       if (data.clusters?.toLong() < 1000000L) {
           return false
@@ -248,6 +250,7 @@ samplesheets:
     include_func: |
       (data.organism?.toLowerCase() == 'homo sapiens' || data.genome?.toLowerCase() == 'grch38')
       && data.sample_type?.toLowerCase() == 'dna'
+      && data.cram != null
     fields:
       sample:
         source: samplename
@@ -266,6 +269,7 @@ samplesheets:
     include_func: |
       (data.organism?.toLowerCase() == 'homo sapiens' || data.genome?.toLowerCase() == 'grch38')
       && data.sample_type?.toLowerCase() == 'dna'
+      && data.cram != null
     filter_func: |
       // Tag based metrics filters
       def coverage = 0.0f

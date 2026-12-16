@@ -180,3 +180,14 @@
   vivar_project: test_project
   family_number: mito_family
   library: mito_prep
+## Research sample (no CRAM created)
+- id: D123research
+  samplename: D123research
+  organism: Homo sapiens
+  tag: Some_Lab
+  aligner: false
+  sample_type: DNA
+  binsize: 20
+  vivar_project: test_project
+  family_number: research_family
+  library: research_prep
