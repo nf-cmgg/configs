@@ -81,7 +81,7 @@ def define_standard_output(samplename: String, aligner, lanes: Integer = 1) {
         }
     }
     else {
-        files = files + ["${samplename}.cram", "${samplename}.cram.crai", "${samplename}.per-base.bed.gz", "${samplename}.pre-base.bed.gz.csi"]
+        files = files + ["${samplename}.cram", "${samplename}.cram.crai", "${samplename}.per-base.bed.gz", "${samplename}.per-base.bed.gz.csi"]
     }
     return files
 }

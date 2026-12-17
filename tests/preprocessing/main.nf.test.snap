@@ -10,7 +10,8 @@
                             "family": "mito_family",
                             "cram": "test_data/mtD123456.cram",
                             "crai": "test_data/mtD123456.cram.crai",
-                            "bed": "test_data/mtD123456.per-base.bed.gz"
+                            "bed": "test_data/mtD123456.per-base.bed.gz",
+                            "bed_index": "test_data/mtD123456.per-base.bed.gz.csi"
                         }
                     ],
                     "nfcmgg_sampletracking_samplesheet.yaml": [
@@ -26,6 +27,7 @@
                             "normdup": false,
                             "nipt": false,
                             "bed": "test_data/mtD123456.per-base.bed.gz",
+                            "bed_index": "test_data/mtD123456.per-base.bed.gz.csi",
                             "vivar_project": "test_project"
                         }
                     ],
@@ -102,7 +104,6 @@
                         },
                         {
                             "sample": "R56789",
-                            "fastq_1": "test_data/R56789_R1_003.fastq.gz",
                             "fastq_2": "test_data/R56789_R2_003.fastq.gz",
                             "strandedness": "unknown",
                             "reads_count": "1200000"
@@ -176,15 +177,8 @@
                             "family": "Proband_123456",
                             "cram": "test_data/D123456WES.cram",
                             "crai": "test_data/D123456WES.cram.crai",
-                            "bed": "test_data/D123456WES.per-base.bed.gz"
-                        },
-                        {
-                            "sample": "D123456WES",
-                            "batch": "WES_prep_F",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D123456WES.cram",
-                            "crai": "test_data/D123456WES.cram.crai",
-                            "bed": "test_data/snp_D123456WES.per-base.bed.gz"
+                            "bed": "test_data/D123456WES.per-base.bed.gz",
+                            "bed_index": "test_data/D123456WES.per-base.bed.gz.csi"
                         },
                         {
                             "sample": "D258963WES",
@@ -192,15 +186,8 @@
                             "family": "Proband_123456",
                             "cram": "test_data/D258963WES.cram",
                             "crai": "test_data/D258963WES.cram.crai",
-                            "bed": "test_data/D258963WES.per-base.bed.gz"
-                        },
-                        {
-                            "sample": "D258963WES",
-                            "batch": "WES_prep_F",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D258963WES.cram",
-                            "crai": "test_data/D258963WES.cram.crai",
-                            "bed": "test_data/snp_D258963WES.per-base.bed.gz"
+                            "bed": "test_data/D258963WES.per-base.bed.gz",
+                            "bed_index": "test_data/D258963WES.per-base.bed.gz.csi"
                         }
                     ],
                     "nfcmgg_sampletracking_samplesheet.yaml": [
@@ -218,24 +205,7 @@
                             "normdup": false,
                             "nipt": false,
                             "bed": "test_data/D123456WES.per-base.bed.gz",
-                            "vivar_project": "test_project",
-                            "coverage_percentage_20x": "95.0",
-                            "samtools_mean_depth": ""
-                        },
-                        {
-                            "sample": "D123456WES",
-                            "family": "Proband_123456",
-                            "pool": "WES_prep",
-                            "sample_bam": "test_data/D123456WES.cram",
-                            "sample_bam_index": "test_data/D123456WES.cram.crai",
-                            "snp_bam": "test_data/snp_D123456WES.cram",
-                            "snp_bam_index": "test_data/snp_D123456WES.cram.crai",
-                            "design_name": "",
-                            "sex": "F",
-                            "binsize": "15",
-                            "normdup": false,
-                            "nipt": false,
-                            "bed": "test_data/snp_D123456WES.per-base.bed.gz",
+                            "bed_index": "test_data/D123456WES.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "95.0",
                             "samtools_mean_depth": ""
@@ -256,39 +226,13 @@
                             "normdup": false,
                             "nipt": false,
                             "bed": "test_data/D258963WES.per-base.bed.gz",
-                            "vivar_project": "test_project",
-                            "coverage_percentage_20x": "60.5",
-                            "samtools_mean_depth": ""
-                        },
-                        {
-                            "sample": "D258963WES",
-                            "family": "Proband_123456",
-                            "pool": "WES_prep",
-                            "sample_bam": "test_data/D258963WES.cram",
-                            "sample_bam_index": "test_data/D258963WES.cram.crai",
-                            "snp_bam": "test_data/snp_D258963WES.cram",
-                            "snp_bam_index": "test_data/snp_D258963WES.cram.crai",
-                            "design_name": "",
-                            "sex": "F",
-                            "binsize": "15",
-                            "normdup": false,
-                            "nipt": false,
-                            "bed": "test_data/snp_D258963WES.per-base.bed.gz",
+                            "bed_index": "test_data/D258963WES.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "60.5",
                             "samtools_mean_depth": ""
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet.yaml": [
-                        {
-                            "sample": "D123456WES",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D123456WES.cram",
-                            "crai": "test_data/D123456WES.cram.crai",
-                            "coverage_percentage_40x": "",
-                            "coverage_percentage_20x": "95.0",
-                            "samtools_mean_depth": ""
-                        },
                         {
                             "sample": "D123456WES",
                             "family": "Proband_123456",
@@ -308,33 +252,9 @@
                             "coverage_percentage_40x": "",
                             "coverage_percentage_20x": "60.5",
                             "samtools_mean_depth": ""
-                        },
-                        {
-                            "sample": "D258963WES",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D258963WES.cram",
-                            "crai": "test_data/D258963WES.cram.crai",
-                            "coverage_percentage_40x": "",
-                            "coverage_percentage_20x": "60.5",
-                            "samtools_mean_depth": ""
                         }
                     ],
                     "nfcmgg_vivar_samplesheet.yaml": [
-                        {
-                            "id": "D123456WES",
-                            "organism": "Homo sapiens",
-                            "tag": "WES",
-                            "binsize": 15,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D123456WES.cram",
-                            "reads_index": "test_data/D123456WES.cram.crai",
-                            "reads_count": "1000005",
-                            "coverage_percentage_20x": "95.0",
-                            "coverage_percentage_40x": "",
-                            "samtools_mean_depth": ""
-                        },
                         {
                             "id": "D123456WES",
                             "organism": "Homo sapiens",
@@ -381,21 +301,6 @@
                             "coverage_percentage_20x": "60.5",
                             "coverage_percentage_40x": "",
                             "samtools_mean_depth": ""
-                        },
-                        {
-                            "id": "D258963WES",
-                            "organism": "Homo sapiens",
-                            "tag": "WES",
-                            "binsize": 15,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D258963WES.cram",
-                            "reads_index": "test_data/D258963WES.cram.crai",
-                            "reads_count": "10589",
-                            "coverage_percentage_20x": "60.5",
-                            "coverage_percentage_40x": "",
-                            "samtools_mean_depth": ""
                         }
                     ],
                     "nfcore_rnafusion_samplesheet.yaml": [
@@ -413,7 +318,8 @@
                             "family": "Proband_123456",
                             "cram": "test_data/D123456WGS.cram",
                             "crai": "test_data/D123456WGS.cram.crai",
-                            "bed": "test_data/D123456WGS.per-base.bed.gz"
+                            "bed": "test_data/D123456WGS.per-base.bed.gz",
+                            "bed_index": "test_data/D123456WGS.per-base.bed.gz.csi"
                         },
                         {
                             "sample": "D258963WGS",
@@ -421,15 +327,8 @@
                             "family": "Proband_123456",
                             "cram": "test_data/D258963WGS.cram",
                             "crai": "test_data/D258963WGS.cram.crai",
-                            "bed": "test_data/D258963WGS.per-base.bed.gz"
-                        },
-                        {
-                            "sample": "D258963WGS",
-                            "batch": "WGS_prep_M",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D258963WGS.cram",
-                            "crai": "test_data/D258963WGS.cram.crai",
-                            "bed": "test_data/snp_D258963WGS.per-base.bed.gz"
+                            "bed": "test_data/D258963WGS.per-base.bed.gz",
+                            "bed_index": "test_data/D258963WGS.per-base.bed.gz.csi"
                         }
                     ],
                     "nfcmgg_sampletracking_samplesheet.yaml": [
@@ -447,6 +346,7 @@
                             "normdup": false,
                             "nipt": false,
                             "bed": "test_data/D123456WGS.per-base.bed.gz",
+                            "bed_index": "test_data/D123456WGS.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "",
                             "samtools_mean_depth": "45.3"
@@ -467,24 +367,7 @@
                             "normdup": false,
                             "nipt": false,
                             "bed": "test_data/D258963WGS.per-base.bed.gz",
-                            "vivar_project": "test_project",
-                            "coverage_percentage_20x": "",
-                            "samtools_mean_depth": "25.3"
-                        },
-                        {
-                            "sample": "D258963WGS",
-                            "family": "Proband_123456",
-                            "pool": "WGS_prep",
-                            "sample_bam": "test_data/D258963WGS.cram",
-                            "sample_bam_index": "test_data/D258963WGS.cram.crai",
-                            "snp_bam": "test_data/snp_D258963WGS.cram",
-                            "snp_bam_index": "test_data/snp_D258963WGS.cram.crai",
-                            "design_name": "",
-                            "sex": "M",
-                            "binsize": "10",
-                            "normdup": false,
-                            "nipt": false,
-                            "bed": "test_data/snp_D258963WGS.per-base.bed.gz",
+                            "bed_index": "test_data/D258963WGS.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "",
                             "samtools_mean_depth": "25.3"
@@ -502,15 +385,6 @@
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet_failed.yaml": [
-                        {
-                            "sample": "D258963WGS",
-                            "family": "Proband_123456",
-                            "cram": "test_data/D258963WGS.cram",
-                            "crai": "test_data/D258963WGS.cram.crai",
-                            "coverage_percentage_40x": "60.0",
-                            "coverage_percentage_20x": "",
-                            "samtools_mean_depth": "25.3"
-                        },
                         {
                             "sample": "D258963WGS",
                             "family": "Proband_123456",
@@ -553,21 +427,6 @@
                             "coverage_percentage_20x": "",
                             "coverage_percentage_40x": "60.0",
                             "samtools_mean_depth": "25.3"
-                        },
-                        {
-                            "id": "D258963WGS",
-                            "organism": "Homo sapiens",
-                            "tag": "WGS",
-                            "binsize": 10,
-                            "project": "test_project",
-                            "normdup": false,
-                            "nipt": false,
-                            "reads": "test_data/D258963WGS.cram",
-                            "reads_index": "test_data/D258963WGS.cram.crai",
-                            "reads_count": "25896",
-                            "coverage_percentage_20x": "",
-                            "coverage_percentage_40x": "60.0",
-                            "samtools_mean_depth": "25.3"
                         }
                     ],
                     "nfcore_rnafusion_samplesheet.yaml": [
@@ -579,7 +438,7 @@
                 }
             }
         ],
-        "timestamp": "2026-12-16T16:35:22.265765147",
+        "timestamp": "2026-12-17T13:43:12.952953484",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.10.7"

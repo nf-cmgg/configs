@@ -65,10 +65,18 @@ output:
     pattern: '.*\.cram$'
   crai:
     pattern: '.*\.crai$'
+  snp_fastq_1:
+    pattern: 'snp_.*R1_\d\d\d\.fastq\.gz$'
+  snp_fastq_2:
+    pattern: 'snp_.*R2_\d\d\d\.fastq\.gz$'
   fastq_1:
     pattern: '.*R1_\d\d\d\.fastq\.gz$'
   fastq_2:
     pattern: '.*R2_\d\d\d\.fastq\.gz$'
+  snp_per_base_bed:
+    pattern: 'snp_.*\.per-base\.bed\.gz$'
+  snp_per_base_bed_index:
+    pattern: 'snp_.*\.per-base\.bed\.gz\.csi$'
   per_base_bed:
     pattern: '.*\.per-base\.bed\.gz$'
   per_base_bed_index:
