@@ -1,0 +1,115 @@
+{
+    "Run test": {
+        "content": [
+            {
+                "nfcmgg_exomecnv_samplesheet.yaml": [
+                    {
+                        "sample": "D123456WES",
+                        "batch": "WES_prep_M",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D123456WES.cram",
+                        "crai": "/path/to/D123456WES.cram.crai",
+                        "bed": "/path/to/D123456WES.per-base.bed.gz",
+                        "bed_index": "/path/to/D123456WES.per-base.bed.gz.csi"
+                    },
+                    {
+                        "sample": "D12sexWES",
+                        "batch": "WES_prep_F",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D12sexWES.cram",
+                        "crai": "/path/to/D12sexWES.cram.crai",
+                        "bed": "/path/to/D12sexWES.per-base.bed.gz",
+                        "bed_index": "/path/to/D12sexWES.per-base.bed.gz.csi"
+                    }
+                ],
+                "nfcmgg_exomecnv_samplesheet_failed.yaml": [
+                    {
+                        "sample": "D12ccfailWES",
+                        "batch": "WES_prep_M",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D12ccfailWES.cram",
+                        "crai": "/path/to/D12ccfailWES.cram.crai",
+                        "bed": "/path/to/D12ccfailWES.per-base.bed.gz",
+                        "bed_index": "/path/to/D12ccfailWES.per-base.bed.gz.csi"
+                    }
+                ],
+                "nfcmgg_smallvariants_samplesheet.yaml": [
+                    {
+                        "sample": "D123456WES",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D123456WES.cram",
+                        "crai": "/path/to/D123456WES.cram.crai",
+                        "calculated_sex": "M",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "All expected"
+                    },
+                    {
+                        "sample": "D12sexWES",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D12sexWES.cram",
+                        "crai": "/path/to/D12sexWES.cram.crai",
+                        "calculated_sex": "F",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "All expected"
+                    }
+                ],
+                "nfcmgg_smallvariants_samplesheet_failed.yaml": [
+                    {
+                        "sample": "D12ccfailWES",
+                        "family": "WES_fam",
+                        "cram": "/path/to/D12ccfailWES.cram",
+                        "crai": "/path/to/D12ccfailWES.cram.crai",
+                        "calculated_sex": "M",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "Some unexpected"
+                    }
+                ],
+                "nfcmgg_vivar_samplesheet.yaml": [
+                    {
+                        "id": "D123456WES",
+                        "binsize": 10,
+                        "project": "Exome",
+                        "normdup": true,
+                        "nipt": false,
+                        "reads": "/path/to/D123456WES.cram",
+                        "reads_index": "/path/to/D123456WES.cram.crai",
+                        "calculated_sex": "M",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "All expected"
+                    },
+                    {
+                        "id": "D12sexWES",
+                        "binsize": 10,
+                        "project": "Exome",
+                        "normdup": true,
+                        "nipt": false,
+                        "reads": "/path/to/D12sexWES.cram",
+                        "reads_index": "/path/to/D12sexWES.cram.crai",
+                        "calculated_sex": "F",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "All expected"
+                    }
+                ],
+                "nfcmgg_vivar_samplesheet_failed.yaml": [
+                    {
+                        "id": "D12ccfailWES",
+                        "binsize": 10,
+                        "project": "Exome",
+                        "normdup": true,
+                        "nipt": false,
+                        "reads": "/path/to/D12ccfailWES.cram",
+                        "reads_index": "/path/to/D12ccfailWES.cram.crai",
+                        "calculated_sex": "M",
+                        "smaple_sex": "M",
+                        "crosscheck_status": "Some unexpected"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-12-16T16:25:33.455959725",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.7"
+        }
+    }
+}

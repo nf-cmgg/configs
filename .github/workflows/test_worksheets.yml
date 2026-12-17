@@ -1,0 +1,34 @@
+name: "Test worksheets"
+description: "Test the viability of the worksheets"
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+
+      - name: Install Nextflow
+        uses: nf-core/setup-nextflow@b4ec1bc7c16a94435159de94a05253542fddf6ef # v3
+
+      - name: Install nf-test
+        uses: nf-core/setup-nf-test@4069fbbaabe94c08faba4ad261bfa88225ba133f # v2
+        with:
+          version: "0.9.5"
+          install-pdiff: true
+
+      - name: Run nf-test
+        shell: bash
+        run: |
+          nf-test test \
+            --ci \
+            --verbose \
+            --tap=test.tap \
+
+            # Save the absolute path of the test.tap file to the output
+            echo "tap_file_path=$(realpath test.tap)" >> $GITHUB_OUTPUT
