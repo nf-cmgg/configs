@@ -65,6 +65,7 @@
   binsize: 15
   vivar_project: test_project
   family_number: Proband_123456
+  roi: /path/to/WES_roi.bed
   library: WES_prep
   sex: F
   test_settings:
@@ -92,6 +93,7 @@
   binsize: 15
   vivar_project: test_project
   family_number: Proband_123456
+  roi: /path/to/WES_roi.bed
   library: WES_prep
   sex: F
   test_settings:

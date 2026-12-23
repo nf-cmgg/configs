@@ -13,6 +13,7 @@
   nipt: false
   bed: /path/to/D123456WES.per-base.bed.gz
   bed_index: /path/to/D123456WES.per-base.bed.gz.csi
+  roi: /path/to/WES_roi.bed
   vivar_project: Exome
   test_settings:
     calculated_sex: M
@@ -33,6 +34,7 @@
   nipt: false
   bed: /path/to/D12sexWES.per-base.bed.gz
   bed_index: /path/to/D12sexWES.per-base.bed.gz.csi
+  roi: /path/to/WES_roi.bed
   vivar_project: Exome
   test_settings:
     calculated_sex: F
@@ -53,6 +55,7 @@
   nipt: false
   bed: /path/to/D12ccfailWES.per-base.bed.gz
   bed_index: /path/to/D12ccfailWES.per-base.bed.gz.csi
+  roi: /path/to/WES_roi.bed
   vivar_project: Exome
   test_settings:
     calculated_sex: M

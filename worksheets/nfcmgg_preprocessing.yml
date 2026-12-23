@@ -31,6 +31,7 @@ input:
     type: boolean
   design_name:
     default: ""
+  roi:
 # Define extra values to be added to the input data, possibly based on other input data
 # This can also be used to overwrite values from the samplesheet if necessary
 # - description: A description of the field. (this is not used by the plugin)
@@ -182,6 +183,7 @@ samplesheets:
       vivar_project:
       coverage_percentage_20x:
       samtools_mean_depth:
+      roi:
   - name: nfcore_rnafusion_samplesheet.yaml
     description: The samplesheet for the nfcore/rnafusion pipeline
     include_func: |
@@ -311,5 +313,6 @@ samplesheets:
       coverage_percentage_40x:
       coverage_percentage_20x:
       samtools_mean_depth:
+      roi:
 samplesheets_settings:
   split_by: tag

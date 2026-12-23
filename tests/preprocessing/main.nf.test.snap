@@ -209,7 +209,8 @@
                             "bed_index": "test_data/D123456WES.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "95.0",
-                            "samtools_mean_depth": ""
+                            "samtools_mean_depth": "",
+                            "roi": "/path/to/WES_roi.bed"
                         }
                     ],
                     "nfcmgg_sampletracking_samplesheet_failed.yaml": [
@@ -230,7 +231,8 @@
                             "bed_index": "test_data/D258963WES.per-base.bed.gz.csi",
                             "vivar_project": "test_project",
                             "coverage_percentage_20x": "60.5",
-                            "samtools_mean_depth": ""
+                            "samtools_mean_depth": "",
+                            "roi": "/path/to/WES_roi.bed"
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet.yaml": [
@@ -241,7 +243,8 @@
                             "crai": "test_data/D123456WES.cram.crai",
                             "coverage_percentage_40x": "",
                             "coverage_percentage_20x": "95.0",
-                            "samtools_mean_depth": ""
+                            "samtools_mean_depth": "",
+                            "roi": "/path/to/WES_roi.bed"
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet_failed.yaml": [
@@ -252,7 +255,8 @@
                             "crai": "test_data/D258963WES.cram.crai",
                             "coverage_percentage_40x": "",
                             "coverage_percentage_20x": "60.5",
-                            "samtools_mean_depth": ""
+                            "samtools_mean_depth": "",
+                            "roi": "/path/to/WES_roi.bed"
                         }
                     ],
                     "nfcmgg_vivar_samplesheet.yaml": [
@@ -439,7 +443,7 @@
                 }
             }
         ],
-        "timestamp": "2026-12-17T13:46:14.034594574",
+        "timestamp": "2026-12-23T13:13:15.078107962",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.10.7"

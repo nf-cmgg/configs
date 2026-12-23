@@ -26,6 +26,7 @@ input:
   vivar_project:
   organism:
   tag:
+  roi:
 values:
   exomecnv_batch:
     func: 'data.pool + "_" + data.calculated_sex'
@@ -58,6 +59,7 @@ samplesheets:
       family:
       cram:
       crai:
+      roi:
       calculated_sex:
       smaple_sex:
         source: sex
