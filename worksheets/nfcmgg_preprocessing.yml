@@ -79,6 +79,8 @@ values:
         default:
           return null
       }
+  msi:
+    func: data.design_name?.toLowerCase()?.startsWith('solid')
 # Define which output files that should be remembered for samplesheet generation.
 # Key-value pairs should be used here where the key is the name used by the plugin
 # All fields can take the following key-value pairs:
@@ -347,5 +349,6 @@ samplesheets:
       design_name:
       labels:
       panels:
+      msi:
 samplesheets_settings:
   split_by: tag

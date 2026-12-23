@@ -225,7 +225,8 @@
                             "panels": [
                                 "panel1",
                                 "panel2"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dseqophthalmo",
@@ -237,7 +238,8 @@
                             "panels": [
                                 "panel1",
                                 "panel2"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dseqsolid",
@@ -249,7 +251,8 @@
                             "panels": [
                                 "panel1",
                                 "panel2"
-                            ]
+                            ],
+                            "msi": true
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet_failed.yaml": [
@@ -445,7 +448,8 @@
                             "panels": [
                                 "One_Panel",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dsmdgfamcanc",
@@ -457,7 +461,8 @@
                             "panels": [
                                 "One_Panel",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dsmdgfamcancffpe",
@@ -470,7 +475,8 @@
                             "panels": [
                                 "One_Panel",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dsmdggonad",
@@ -482,7 +488,8 @@
                             "panels": [
                                 "One_Panel",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dsmdgvario",
@@ -494,7 +501,8 @@
                             "panels": [
                                 "One_Panel",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         },
                         {
                             "sample": "Dsmdgvarioffpe",
@@ -506,7 +514,8 @@
                             "panels": [
                                 "EpidermalNevus_FFPE",
                                 "Another_Panel"
-                            ]
+                            ],
+                            "msi": false
                         }
                     ],
                     "nfcmgg_smallvariants_samplesheet_failed.yaml": [
@@ -876,7 +885,7 @@
                 }
             }
         ],
-        "timestamp": "2026-12-23T15:37:57.83681722",
+        "timestamp": "2026-12-23T15:48:07.654231663",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.10.7"
