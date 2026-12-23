@@ -54,7 +54,11 @@ values:
       (data.organism?.toLowerCase() == 'mus musculus' || data.genome?.toLowerCase() == 'mm10')
       && ![100, 500].contains(data.binsize) ? 100 : data.binsize
   exomecnv_batch:
-    func: 'data.library + "_" + data.sex'
+    func: |
+      if(data.tag?.toLowerCase() in ['seqcap', 'seqcapmdg']) {
+        return data.design_name
+      }
+      return data.library + "_" + data.sex
   vardict_min_af:
     func: |
       switch(data.design_name?.toLowerCase()) {
