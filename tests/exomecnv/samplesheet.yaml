@@ -1,0 +1,36 @@
+# A normal WES sample
+- sample: D123456WES
+  batch: WES_prep_M
+  family: WES_fam
+  cram: /path/to/D123456WES.cram
+  crai: /path/to/D123456WES.cram.crai
+  bed: /path/to/D123456WES.per-base.bed.gz
+  bed_index: /path/to/D123456WES.per-base.bed.gz.csi
+  tag: WES
+## SeqCap example - Ophthalmo
+- sample: Dseqophthalmo
+  batch: Ophthalmo_v1
+  family: seqcapfam
+  tag: SeqCap
+  design_name: Ophthalmo_v1
+  panels:
+    - panel1
+    - panel2
+  cram: /path/to/Dseqophthalmo.cram
+  crai: /path/to/Dseqophthalmo.cram.crai
+  bed: /path/to/Dseqophthalmo.per-base.bed.gz
+  bed_index: /path/to/Dseqophthalmo.per-base.bed.gz.csi
+## SeqCapMDG example - Connective Tissue
+- sample: Dsmdgct
+  batch: Connective_tissue_v6
+  family: seqcapmdgfam
+  tag: SeqCapMDG
+  design_name: Connective_tissue_v6
+  panels:
+    - One_Panel
+    - Another_Panel
+  cram: /path/to/Dsmdgct.cram
+  crai: /path/to/Dsmdgct.cram.crai
+  bed: /path/to/Dsmdgct.per-base.bed.gz
+  bed_index: /path/to/Dsmdgct.per-base.bed.gz.csi
+

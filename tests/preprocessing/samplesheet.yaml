@@ -193,3 +193,131 @@
   vivar_project: test_project
   family_number: research_family
   library: research_prep
+## SeqCap example - Solid
+- id: Dseqsolid
+  samplename: Dseqsolid
+  organism: Homo sapiens
+  family_number: seqcapfam
+  tag: SeqCap
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcap_prep
+  design_name: Solid_v4
+  sex: M
+  panels:
+    - panel1
+    - panel2
+## SeqCap example - Hemato
+- id: Dseqhemato
+  samplename: Dseqhemato
+  organism: Homo sapiens
+  family_number: seqcapfam
+  tag: SeqCap
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcap_prep
+  design_name: Hemato_v5
+  sex: M
+  panels:
+    - panel1
+    - panel2
+## SeqCap example - Ophthalmo
+- id: Dseqophthalmo
+  samplename: Dseqophthalmo
+  organism: Homo sapiens
+  family_number: seqcapfam
+  tag: SeqCap
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcap_prep
+  design_name: Ophthalmo_v1
+  sex: M
+  panels:
+    - panel1
+    - panel2
+## SeqCapMDG example - Connective Tissue
+- id: Dsmdgct
+  samplename: Dsmdgct
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: Connective_tissue_v6
+  sex: F
+  panels:
+    - One_Panel
+    - Another_Panel
+## SeqCapMDG example - Vario, FFPE panel
+- id: Dsmdgvarioffpe
+  samplename: Dsmdgvarioffpe
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: Vario_v1
+  sex: F
+  panels:
+    - EpidermalNevus_FFPE
+    - Another_Panel
+## SeqCapMDG example - Vario
+- id: Dsmdgvario
+  samplename: Dsmdgvario
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: Vario_v1
+  sex: F
+  panels:
+    - One_Panel
+    - Another_Panel
+## SeqCapMDG example - FamCanc
+- id: Dsmdgfamcanc
+  samplename: Dsmdgfamcanc
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: FamCanc_v3
+  sex: F
+  panels:
+    - One_Panel
+    - Another_Panel
+## SeqCapMDG example - FamCanc, FFPE
+- id: Dsmdgfamcancffpe
+  samplename: Dsmdgfamcancffpe
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: FamCanc_v3
+  labels:
+    - FFPE
+  sex: F
+  panels:
+    - One_Panel
+    - Another_Panel
+## SeqCapMDG example - Gonad
+- id: Dsmdggonad
+  samplename: Dsmdggonad
+  family_number: seqcapmdgfam
+  organism: Homo sapiens
+  tag: SeqCapMDG
+  aligner: 'bwamem3'
+  sample_type: DNA
+  library: seqcapmdg_prep
+  design_name: Gonad_v1
+  sex: F
+  panels:
+    - One_Panel
+    - Another_Panel
