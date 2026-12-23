@@ -21,7 +21,6 @@
                             "pool": "mito_prep",
                             "sample_bam": "test_data/mtD123456.cram",
                             "sample_bam_index": "test_data/mtD123456.cram.crai",
-                            "design_name": "",
                             "sex": "U",
                             "binsize": "20",
                             "normdup": false,
@@ -141,6 +140,444 @@
                         }
                     ]
                 },
+                "SeqCap": {
+                    "nfcmgg_exomecnv_samplesheet.yaml": [
+                        {
+                            "sample": "Dseqhemato",
+                            "batch": "seqcap_prep_M",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqhemato.cram",
+                            "crai": "test_data/Dseqhemato.cram.crai",
+                            "bed": "test_data/Dseqhemato.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqhemato.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dseqophthalmo",
+                            "batch": "seqcap_prep_M",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqophthalmo.cram",
+                            "crai": "test_data/Dseqophthalmo.cram.crai",
+                            "bed": "test_data/Dseqophthalmo.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqophthalmo.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dseqsolid",
+                            "batch": "seqcap_prep_M",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqsolid.cram",
+                            "crai": "test_data/Dseqsolid.cram.crai",
+                            "bed": "test_data/Dseqsolid.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqsolid.per-base.bed.gz.csi"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet.yaml": [
+                        {
+                            "sample": "Dseqhemato",
+                            "family": "seqcapfam",
+                            "pool": "seqcap_prep",
+                            "sample_bam": "test_data/Dseqhemato.cram",
+                            "sample_bam_index": "test_data/Dseqhemato.cram.crai",
+                            "design_name": "Hemato_v5",
+                            "sex": "M",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dseqhemato.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqhemato.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dseqophthalmo",
+                            "family": "seqcapfam",
+                            "pool": "seqcap_prep",
+                            "sample_bam": "test_data/Dseqophthalmo.cram",
+                            "sample_bam_index": "test_data/Dseqophthalmo.cram.crai",
+                            "design_name": "Ophthalmo_v1",
+                            "sex": "M",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dseqophthalmo.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqophthalmo.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dseqsolid",
+                            "family": "seqcapfam",
+                            "pool": "seqcap_prep",
+                            "sample_bam": "test_data/Dseqsolid.cram",
+                            "sample_bam_index": "test_data/Dseqsolid.cram.crai",
+                            "design_name": "Solid_v4",
+                            "sex": "M",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dseqsolid.per-base.bed.gz",
+                            "bed_index": "test_data/Dseqsolid.per-base.bed.gz.csi"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_smallvariants_samplesheet.yaml": [
+                        {
+                            "sample": "Dseqhemato",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqhemato.cram",
+                            "crai": "test_data/Dseqhemato.cram.crai",
+                            "vardict_min_af": 0.02,
+                            "design_name": "Hemato_v5",
+                            "panels": [
+                                "panel1",
+                                "panel2"
+                            ]
+                        },
+                        {
+                            "sample": "Dseqophthalmo",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqophthalmo.cram",
+                            "crai": "test_data/Dseqophthalmo.cram.crai",
+                            "vardict_min_af": 0.1,
+                            "design_name": "Ophthalmo_v1",
+                            "panels": [
+                                "panel1",
+                                "panel2"
+                            ]
+                        },
+                        {
+                            "sample": "Dseqsolid",
+                            "family": "seqcapfam",
+                            "cram": "test_data/Dseqsolid.cram",
+                            "crai": "test_data/Dseqsolid.cram.crai",
+                            "vardict_min_af": 0.02,
+                            "design_name": "Solid_v4",
+                            "panels": [
+                                "panel1",
+                                "panel2"
+                            ]
+                        }
+                    ],
+                    "nfcmgg_smallvariants_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet_failed.yaml": [
+                        {
+                            "id": "Dseqhemato",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCap",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dseqhemato.cram",
+                            "reads_index": "test_data/Dseqhemato.cram.crai"
+                        },
+                        {
+                            "id": "Dseqophthalmo",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCap",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dseqophthalmo.cram",
+                            "reads_index": "test_data/Dseqophthalmo.cram.crai"
+                        },
+                        {
+                            "id": "Dseqsolid",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCap",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dseqsolid.cram",
+                            "reads_index": "test_data/Dseqsolid.cram.crai"
+                        }
+                    ],
+                    "nfcore_rnafusion_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcore_rnafusion_samplesheet_failed.yaml": [
+                        
+                    ]
+                },
+                "SeqCapMDG": {
+                    "nfcmgg_exomecnv_samplesheet.yaml": [
+                        {
+                            "sample": "Dsmdgct",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgct.cram",
+                            "crai": "test_data/Dsmdgct.cram.crai",
+                            "bed": "test_data/Dsmdgct.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgct.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgfamcanc",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgfamcanc.cram",
+                            "crai": "test_data/Dsmdgfamcanc.cram.crai",
+                            "bed": "test_data/Dsmdgfamcanc.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgfamcanc.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgfamcancffpe",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgfamcancffpe.cram",
+                            "crai": "test_data/Dsmdgfamcancffpe.cram.crai",
+                            "bed": "test_data/Dsmdgfamcancffpe.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgfamcancffpe.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdggonad",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdggonad.cram",
+                            "crai": "test_data/Dsmdggonad.cram.crai",
+                            "bed": "test_data/Dsmdggonad.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdggonad.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgvario",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgvario.cram",
+                            "crai": "test_data/Dsmdgvario.cram.crai",
+                            "bed": "test_data/Dsmdgvario.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgvario.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgvarioffpe",
+                            "batch": "seqcapmdg_prep_F",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgvarioffpe.cram",
+                            "crai": "test_data/Dsmdgvarioffpe.cram.crai",
+                            "bed": "test_data/Dsmdgvarioffpe.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgvarioffpe.per-base.bed.gz.csi"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet.yaml": [
+                        {
+                            "sample": "Dsmdgct",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdgct.cram",
+                            "sample_bam_index": "test_data/Dsmdgct.cram.crai",
+                            "design_name": "Connective_tissue_v6",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdgct.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgct.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgfamcanc",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdgfamcanc.cram",
+                            "sample_bam_index": "test_data/Dsmdgfamcanc.cram.crai",
+                            "design_name": "FamCanc_v3",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdgfamcanc.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgfamcanc.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgfamcancffpe",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdgfamcancffpe.cram",
+                            "sample_bam_index": "test_data/Dsmdgfamcancffpe.cram.crai",
+                            "design_name": "FamCanc_v3",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdgfamcancffpe.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgfamcancffpe.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdggonad",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdggonad.cram",
+                            "sample_bam_index": "test_data/Dsmdggonad.cram.crai",
+                            "design_name": "Gonad_v1",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdggonad.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdggonad.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgvario",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdgvario.cram",
+                            "sample_bam_index": "test_data/Dsmdgvario.cram.crai",
+                            "design_name": "Vario_v1",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdgvario.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgvario.per-base.bed.gz.csi"
+                        },
+                        {
+                            "sample": "Dsmdgvarioffpe",
+                            "family": "seqcapmdgfam",
+                            "pool": "seqcapmdg_prep",
+                            "sample_bam": "test_data/Dsmdgvarioffpe.cram",
+                            "sample_bam_index": "test_data/Dsmdgvarioffpe.cram.crai",
+                            "design_name": "Vario_v1",
+                            "sex": "F",
+                            "normdup": false,
+                            "nipt": false,
+                            "bed": "test_data/Dsmdgvarioffpe.per-base.bed.gz",
+                            "bed_index": "test_data/Dsmdgvarioffpe.per-base.bed.gz.csi"
+                        }
+                    ],
+                    "nfcmgg_sampletracking_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_smallvariants_samplesheet.yaml": [
+                        {
+                            "sample": "Dsmdgct",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgct.cram",
+                            "crai": "test_data/Dsmdgct.cram.crai",
+                            "vardict_min_af": 0.1,
+                            "design_name": "Connective_tissue_v6",
+                            "panels": [
+                                "One_Panel",
+                                "Another_Panel"
+                            ]
+                        },
+                        {
+                            "sample": "Dsmdgfamcanc",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgfamcanc.cram",
+                            "crai": "test_data/Dsmdgfamcanc.cram.crai",
+                            "vardict_min_af": 0.1,
+                            "design_name": "FamCanc_v3",
+                            "panels": [
+                                "One_Panel",
+                                "Another_Panel"
+                            ]
+                        },
+                        {
+                            "sample": "Dsmdgfamcancffpe",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgfamcancffpe.cram",
+                            "crai": "test_data/Dsmdgfamcancffpe.cram.crai",
+                            "vardict_min_af": 0.01,
+                            "design_name": "FamCanc_v3",
+                            "labels": "FFPE",
+                            "panels": [
+                                "One_Panel",
+                                "Another_Panel"
+                            ]
+                        },
+                        {
+                            "sample": "Dsmdggonad",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdggonad.cram",
+                            "crai": "test_data/Dsmdggonad.cram.crai",
+                            "vardict_min_af": 0.02,
+                            "design_name": "Gonad_v1",
+                            "panels": [
+                                "One_Panel",
+                                "Another_Panel"
+                            ]
+                        },
+                        {
+                            "sample": "Dsmdgvario",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgvario.cram",
+                            "crai": "test_data/Dsmdgvario.cram.crai",
+                            "vardict_min_af": 0.1,
+                            "design_name": "Vario_v1",
+                            "panels": [
+                                "One_Panel",
+                                "Another_Panel"
+                            ]
+                        },
+                        {
+                            "sample": "Dsmdgvarioffpe",
+                            "family": "seqcapmdgfam",
+                            "cram": "test_data/Dsmdgvarioffpe.cram",
+                            "crai": "test_data/Dsmdgvarioffpe.cram.crai",
+                            "vardict_min_af": 0.02,
+                            "design_name": "Vario_v1",
+                            "panels": [
+                                "EpidermalNevus_FFPE",
+                                "Another_Panel"
+                            ]
+                        }
+                    ],
+                    "nfcmgg_smallvariants_samplesheet_failed.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcmgg_vivar_samplesheet_failed.yaml": [
+                        {
+                            "id": "Dsmdgct",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdgct.cram",
+                            "reads_index": "test_data/Dsmdgct.cram.crai"
+                        },
+                        {
+                            "id": "Dsmdgfamcanc",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdgfamcanc.cram",
+                            "reads_index": "test_data/Dsmdgfamcanc.cram.crai"
+                        },
+                        {
+                            "id": "Dsmdgfamcancffpe",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdgfamcancffpe.cram",
+                            "reads_index": "test_data/Dsmdgfamcancffpe.cram.crai"
+                        },
+                        {
+                            "id": "Dsmdggonad",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdggonad.cram",
+                            "reads_index": "test_data/Dsmdggonad.cram.crai"
+                        },
+                        {
+                            "id": "Dsmdgvario",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdgvario.cram",
+                            "reads_index": "test_data/Dsmdgvario.cram.crai"
+                        },
+                        {
+                            "id": "Dsmdgvarioffpe",
+                            "organism": "Homo sapiens",
+                            "tag": "SeqCapMDG",
+                            "normdup": false,
+                            "nipt": false,
+                            "reads": "test_data/Dsmdgvarioffpe.cram",
+                            "reads_index": "test_data/Dsmdgvarioffpe.cram.crai"
+                        }
+                    ],
+                    "nfcore_rnafusion_samplesheet.yaml": [
+                        
+                    ],
+                    "nfcore_rnafusion_samplesheet_failed.yaml": [
+                        
+                    ]
+                },
                 "Some_Lab": {
                     "nfcmgg_exomecnv_samplesheet.yaml": [
                         
@@ -200,7 +637,6 @@
                             "sample_bam_index": "test_data/D123456WES.cram.crai",
                             "snp_bam": "test_data/snp_D123456WES.cram",
                             "snp_bam_index": "test_data/snp_D123456WES.cram.crai",
-                            "design_name": "",
                             "sex": "F",
                             "binsize": "15",
                             "normdup": false,
@@ -222,7 +658,6 @@
                             "sample_bam_index": "test_data/D258963WES.cram.crai",
                             "snp_bam": "test_data/snp_D258963WES.cram",
                             "snp_bam_index": "test_data/snp_D258963WES.cram.crai",
-                            "design_name": "",
                             "sex": "F",
                             "binsize": "15",
                             "normdup": false,
@@ -345,7 +780,6 @@
                             "sample_bam_index": "test_data/D123456WGS.cram.crai",
                             "snp_bam": "test_data/snp_D123456WGS.cram",
                             "snp_bam_index": "test_data/snp_D123456WGS.cram.crai",
-                            "design_name": "",
                             "sex": "M",
                             "binsize": "10",
                             "normdup": false,
@@ -366,7 +800,6 @@
                             "sample_bam_index": "test_data/D258963WGS.cram.crai",
                             "snp_bam": "test_data/snp_D258963WGS.cram",
                             "snp_bam_index": "test_data/snp_D258963WGS.cram.crai",
-                            "design_name": "",
                             "sex": "M",
                             "binsize": "10",
                             "normdup": false,
@@ -443,7 +876,7 @@
                 }
             }
         ],
-        "timestamp": "2026-12-23T13:13:15.078107962",
+        "timestamp": "2026-12-23T15:37:57.83681722",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.10.7"

@@ -30,8 +30,11 @@ input:
     default: true
     type: boolean
   design_name:
-    default: ""
   roi:
+  panels:
+    type: list
+  labels:
+    type: list
 # Define extra values to be added to the input data, possibly based on other input data
 # This can also be used to overwrite values from the samplesheet if necessary
 # - description: A description of the field. (this is not used by the plugin)
@@ -52,6 +55,30 @@ values:
       && ![100, 500].contains(data.binsize) ? 100 : data.binsize
   exomecnv_batch:
     func: 'data.library + "_" + data.sex'
+  vardict_min_af:
+    func: |
+      switch(data.design_name?.toLowerCase()) {
+        case { it in ['solid_v4', 'hemato_v5', 'gonad_v1'] }:
+          return 0.02
+        case { it in ['ophthalmo_v1', 'connective_tissue_v6'] }:
+          return 0.1
+        case 'vario_v1':
+          if (
+            'EpidermalNevus_FFPE' in data.panels ||
+            'Rasopathy_FFPE' in data.panels ||
+            'VascularMalformations_FFPE' in data.panels
+          ) {
+            return 0.02
+          }
+          return 0.1
+        case 'famcanc_v3':
+          if ('FFPE' in data.labels) {
+            return 0.01
+          }
+          return 0.1
+        default:
+          return null
+      }
 # Define which output files that should be remembered for samplesheet generation.
 # Key-value pairs should be used here where the key is the name used by the plugin
 # All fields can take the following key-value pairs:
@@ -196,7 +223,9 @@ samplesheets:
       sample:
         source: samplename
       fastq_1:
+        expand: true
       fastq_2:
+        expand: true
       strandedness:
       reads_count:
         source: clusters
@@ -314,5 +343,9 @@ samplesheets:
       coverage_percentage_20x:
       samtools_mean_depth:
       roi:
+      vardict_min_af:
+      design_name:
+      labels:
+      panels:
 samplesheets_settings:
   split_by: tag
