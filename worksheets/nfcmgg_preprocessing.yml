@@ -52,6 +52,12 @@ values:
       && ![100, 500].contains(data.binsize) ? 100 : data.binsize
   exomecnv_batch:
     func: 'data.library + "_" + data.sex'
+  smallvariants_family_number:
+    func: |
+      if(data.tag.toLowerCase() in ["seqcap", "seqcapmdg"]) {
+        return data.samplename
+      }
+      return data.family_number
 # Define which output files that should be remembered for samplesheet generation.
 # Key-value pairs should be used here where the key is the name used by the plugin
 # All fields can take the following key-value pairs:
@@ -307,7 +313,7 @@ samplesheets:
       sample:
         source: samplename
       family:
-        source: family_number
+        source: smallvariants_family_number
       cram:
       crai:
       coverage_percentage_40x:
