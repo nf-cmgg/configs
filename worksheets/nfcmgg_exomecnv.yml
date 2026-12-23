@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/nf-cmgg/plugin/main/worksheet-schema.json
+name: nf-cmgg/exomecnv
+id_field: sample
+input:
+  sample:
+  batch:
+  family:
+  cram:
+  crai:
+  bed:
+  bed_index:
+  vcf:
+  vcf_index:
+  tag:
+  design_name:
+values:
+  panel: # TODO
+    value: 'test'
+  panel_genelist: # TODO
+    value: 'test'
+  design_genelist: # TODO
+    value: 'test'
+  cnv_database: # TODO
+    value: 'test'
+output:
+  merged_reads:
+    pattern: ".*\\.merged\\.txt$"
+  vep_vcf:
+    pattern: ".*\\.vep\\.vcf\\.gz$"
+  vep_tbi:
+    pattern: ".*\\.vep\\.vcf\\.gz\\.tbi$"
+  out_vcf:
+    pattern: ".*\\.vcf\\.gz$"
+  out_tbi:
+    pattern: ".*\\.vcf\\.gz\\.tbi$"
+samplesheets:
+  - name: nfcmgg_report_samplesheet.yaml
+    include_func: data.tag?.toLowerCase() == 'seqcap'
+    fields:
+      sample:
+      design:
+        source: design_name
+      panel:
+        expand: true # TODO confirm this behaviour
+      panel_genelist: # TODO
+      design_genelist: # TODO
+      vcf:
+        source: vep_vcf
+      cnv_database: # TODO
+
+
+      

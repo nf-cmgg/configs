@@ -1,0 +1,24 @@
+{
+    "Run test": {
+        "content": [
+            {
+                "nfcmgg_report_samplesheet.yaml": [
+                    {
+                        "sample": "Dseqophthalmo",
+                        "design": "Ophthalmo_v1",
+                        "panel": "test",
+                        "panel_genelist": "test",
+                        "design_genelist": "test",
+                        "vcf": "test_data/Dseqophthalmo.vep.vcf.gz",
+                        "cnv_database": "test"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-12-23T17:08:41.827078724",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.10.7"
+        }
+    }
+}

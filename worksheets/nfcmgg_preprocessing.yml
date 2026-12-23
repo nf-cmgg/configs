@@ -309,6 +309,8 @@ samplesheets:
         source: per_base_bed
       bed_index:
         source: per_base_bed_index
+      tag:
+      design_name:
   - name: nfcmgg_smallvariants_samplesheet.yaml
     description: The samplesheet for the nf-cmgg/smallvariants pipeline
     include_func: |
